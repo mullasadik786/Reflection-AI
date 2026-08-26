@@ -1,0 +1,6 @@
+{
+  "name": "Reflection AI",
+  "description": "A private, secure AI-powered journal and personal reflection platform with Google Sign-In, Gemini reflection modes, AI memories, goals, insights, and encrypted document vault.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
